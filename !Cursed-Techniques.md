@@ -4,12 +4,12 @@ Fret not, however, as you can gain some cursed techniques later on.
 
 So what cursed techniques are available currently?
 
-## Limitless | An expensive but powerful.
+## Limitless | Expensive but powerful.
 As said above, this cursed technique is powerful, but will also take a large amount of cursed energy to use. If you are blessed with this technique you should use binding vows and craft death paintings to achieve higher recovery tiers quickly!
 
 The only way to obtain this cursed technique is being lucky during spawn, and you start off unable to use anything but blue initially!
 
-## Shrine | low cost and high DPS.
+## Shrine | Low cost and high DPS.
 
 Among the cheapest cursed techniques, costing little to send out flying and (near) invisible slices. Although dismantle might not be as powerful as a direct hit from a standard minecraft sword it makes up for it in the amount of projectiles it can fire in a mere second.
 
