@@ -1,0 +1,1 @@
+A cursed technique that stands above the rest in utility, power and destruction.
