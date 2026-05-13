@@ -9,6 +9,7 @@ You have been given a cursed technique (or none!), some cursed energy (or none!)
 
 You can check your stats by writing `/trigger jjcmenu` in chat and selecting `Current stats`
 You might see something like this in chat:
+
 <img width="590" height="112" alt="bilde" src="https://github.com/user-attachments/assets/6e254ff3-3f5e-493e-b468-80607cb5ab9e" />
 
 Your max cursed energy, as you might assume, is how much cursed energy you are capable of regenerating to.
