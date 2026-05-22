@@ -31,16 +31,16 @@ Fingers and Death Paintings are consumables that are crafted and then consumed, 
 Shortcuts:
 
 # [Cursed Techniques](https://github.com/KenanTheFab/Jujutsukraft/wiki/Cursed-Techniques)
-## [Limitless](https://github.com/KenanTheFab/Jujutsukraft/wiki/Limitless)
-## [Shrine](https://github.com/KenanTheFab/Jujutsukraft/wiki/Shrine)
-## [Boogie Woogie](https://github.com/KenanTheFab/Jujutsukraft/wiki/Boogie-Woogie)
-## [Blood Manipulation](https://github.com/KenanTheFab/Jujutsukraft/wiki/Blood-Manipulation)
+### [Limitless](https://github.com/KenanTheFab/Jujutsukraft/wiki/Limitless)
+### [Shrine](https://github.com/KenanTheFab/Jujutsukraft/wiki/Shrine)
+### [Boogie Woogie](https://github.com/KenanTheFab/Jujutsukraft/wiki/Boogie-Woogie)
+### [Blood Manipulation](https://github.com/KenanTheFab/Jujutsukraft/wiki/Blood-Manipulation)
 
 # Items
-## [Cursed Womb: Death Paintings](https://github.com/KenanTheFab/Jujutsukraft/wiki/Cursed-Womb:-Death-Paintings)
-## Sukuna Finger.
+### [Cursed Womb: Death Paintings](https://github.com/KenanTheFab/Jujutsukraft/wiki/Cursed-Womb:-Death-Paintings)
+### Sukuna Finger.
 
 # Misc techniques
-## Simple Domain
-## Domain Expansion
-## [Reverse Curse Technique](https://github.com/KenanTheFab/Jujutsukraft/wiki/Reverse-Curse-Technique)
+### Simple Domain
+### Domain Expansion
+### [Reverse Curse Technique](https://github.com/KenanTheFab/Jujutsukraft/wiki/Reverse-Curse-Technique)
