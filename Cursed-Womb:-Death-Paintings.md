@@ -10,7 +10,8 @@ When consuming you have a *chance* to improve your regeneration speed.
 * Tier 3-5 - 1% chance to improve.
 
 and if you consume 6 death paintings, you gain access to blood manipulation! (Even if you already have a technique!)
-*On consumption you will also be poisoned.
+
+*_On consumption you will also be poisoned._
 
 Additionally, you can craft 9 of the death paintings together to make...
 
