@@ -17,4 +17,5 @@ If your domain has been active for 30 seconds the fire arrow attack is transform
 
 Once used your domain will crumble alongside it, even if the shrine was out of the blast zone, so be sure to save it as a finisher!
 
-Shrine is one of two techniques that can perform a [domain expansion](https://github.com/KenanTheFab/Jujutsukraft/wiki/Domains).
+
+Shrine can be obtained by consuming 15 [Sukuna fingers.](https://github.com/KenanTheFab/Jujutsukraft/wiki/Sukuna-Fingers) and is one of two techniques that can perform a [domain expansion](https://github.com/KenanTheFab/Jujutsukraft/wiki/Domains).
