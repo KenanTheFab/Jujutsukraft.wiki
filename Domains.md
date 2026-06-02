@@ -52,6 +52,8 @@ Unlimited Void can be broken by destroying the "core" at the center.
 
 When the domain is taken down the caster will be left in burnout for 2 minutes and 30 seconds.
 
+(Due to an oversight, Unlimited Void can also target domains like Malevolent Shrine! If you get close enough you can cast Unlimited Void and take down the shrine.)
+
 # Burnout
 
 After your domain is destroyed you will be left unable to cast techniques with the exception of:
